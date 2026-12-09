@@ -1,0 +1,666 @@
+{
+ "as_of": "2026-12-09 01:35 EST",
+ "summary": {
+  "total": 71,
+  "active": 8,
+  "by_strategy": {
+   "adr": {
+    "candidates": 25,
+    "active": 2
+   },
+   "equivalent": {
+    "candidates": 17,
+    "active": 3
+   },
+   "pairs": {
+    "candidates": 23,
+    "active": 2
+   },
+   "merger": {
+    "candidates": 6,
+    "active": 1
+   }
+  }
+ },
+ "opportunities": [
+  {
+   "id": "adr:IBN/ICICIBANK.NS",
+   "signal": "SELL IBN / BUY ICICIBANK.NS",
+   "active": true,
+   "zscore": 2.762,
+   "edge_bps": 232.4,
+   "net_edge_bps": 202.4,
+   "score": 2.7619126295805776
+  },
+  {
+   "id": "equivalent:GOOGL/GOOG",
+   "signal": "SELL GOOGL / BUY GOOG",
+   "active": true,
+   "zscore": 2.364,
+   "edge_bps": 31.3,
+   "net_edge_bps": 11.3,
+   "score": 2.3644207861086324
+  },
+  {
+   "id": "adr:SAP/SAP.DE",
+   "signal": "SELL SAP / BUY SAP.DE",
+   "active": true,
+   "zscore": 2.341,
+   "edge_bps": 90.4,
+   "net_edge_bps": 60.4,
+   "score": 2.341230316207733
+  },
+  {
+   "id": "equivalent:HEI/HEI-A",
+   "signal": "SELL HEI / BUY HEI-A",
+   "active": true,
+   "zscore": 2.281,
+   "edge_bps": 140.6,
+   "net_edge_bps": 120.6,
+   "score": 2.281328710891541
+  },
+  {
+   "id": "pairs:XEL/WEC",
+   "signal": "BUY XEL / SELL WEC",
+   "active": true,
+   "zscore": -2.245,
+   "edge_bps": 183.3,
+   "net_edge_bps": 163.3,
+   "score": 2.245350000655159
+  },
+  {
+   "id": "equivalent:NWSA/NWS",
+   "signal": "BUY NWSA / SELL NWS",
+   "active": true,
+   "zscore": -2.107,
+   "edge_bps": 87.1,
+   "net_edge_bps": 67.1,
+   "score": 2.107330021175659
+  },
+  {
+   "id": "pairs:PHM/TOL",
+   "signal": "SELL PHM / BUY TOL",
+   "active": true,
+   "zscore": 2.088,
+   "edge_bps": 206.6,
+   "net_edge_bps": 186.6,
+   "score": 2.0875052816918367
+  },
+  {
+   "id": "merger:PRTH",
+   "signal": "BUY PRTH",
+   "active": true,
+   "zscore": null,
+   "edge_bps": 138.5,
+   "net_edge_bps": 133.5,
+   "score": 0.0994
+  },
+  {
+   "id": "equivalent:GLD/IAU",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.956,
+   "edge_bps": 2.2,
+   "net_edge_bps": -17.8,
+   "score": 1.9564971159235969
+  },
+  {
+   "id": "adr:TSM/2330.TW",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.833,
+   "edge_bps": 363.8,
+   "net_edge_bps": 333.8,
+   "score": 1.8334972092021906
+  },
+  {
+   "id": "pairs:XEL/DUK",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.808,
+   "edge_bps": 145.9,
+   "net_edge_bps": 125.9,
+   "score": 1.807820410854276
+  },
+  {
+   "id": "adr:SHEL/SHEL.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.257,
+   "edge_bps": 45.5,
+   "net_edge_bps": 15.5,
+   "score": 1.2566699866693707
+  },
+  {
+   "id": "pairs:MDLZ/KDP",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.216,
+   "edge_bps": 250.9,
+   "net_edge_bps": 230.9,
+   "score": 1.2160485034840962
+  },
+  {
+   "id": "equivalent:FOXA/FOX",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.192,
+   "edge_bps": 20.0,
+   "net_edge_bps": -0.0,
+   "score": 1.1915868777253622
+  },
+  {
+   "id": "equivalent:UAA/UA",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.178,
+   "edge_bps": 49.7,
+   "net_edge_bps": 29.7,
+   "score": 1.1782693833178781
+  },
+  {
+   "id": "equivalent:EFA/IEFA",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.162,
+   "edge_bps": 7.0,
+   "net_edge_bps": -13.0,
+   "score": 1.1615959925322845
+  },
+  {
+   "id": "adr:BP/BP.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.112,
+   "edge_bps": 53.6,
+   "net_edge_bps": 23.6,
+   "score": 1.1121277093968562
+  },
+  {
+   "id": "pairs:GPN/MA",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.079,
+   "edge_bps": 295.9,
+   "net_edge_bps": 275.9,
+   "score": 1.0789769894003542
+  },
+  {
+   "id": "pairs:HII/NOC",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.066,
+   "edge_bps": 243.5,
+   "net_edge_bps": 223.5,
+   "score": 1.0660302745180241
+  },
+  {
+   "id": "equivalent:LEN/LEN-B",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.065,
+   "edge_bps": 45.2,
+   "net_edge_bps": 25.2,
+   "score": 1.0646722945026366
+  },
+  {
+   "id": "pairs:XEL/SO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.063,
+   "edge_bps": 72.6,
+   "net_edge_bps": 52.6,
+   "score": 1.0625822903656206
+  },
+  {
+   "id": "pairs:DHI/TOL",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.033,
+   "edge_bps": 152.2,
+   "net_edge_bps": 132.2,
+   "score": 1.032847080617527
+  },
+  {
+   "id": "adr:NVO/NOVO-B.CO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.972,
+   "edge_bps": 43.8,
+   "net_edge_bps": 13.8,
+   "score": 0.9716234440120276
+  },
+  {
+   "id": "adr:TM/7203.T",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.916,
+   "edge_bps": 54.5,
+   "net_edge_bps": 24.5,
+   "score": 0.9156933078097802
+  },
+  {
+   "id": "pairs:MU/AMD",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.844,
+   "edge_bps": 509.5,
+   "net_edge_bps": 489.5,
+   "score": 0.8436934045275971
+  },
+  {
+   "id": "adr:SONY/6758.T",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.789,
+   "edge_bps": 50.9,
+   "net_edge_bps": 20.9,
+   "score": 0.788942428580791
+  },
+  {
+   "id": "pairs:CHD/PG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.768,
+   "edge_bps": 128.6,
+   "net_edge_bps": 108.6,
+   "score": 0.7681185560478013
+  },
+  {
+   "id": "equivalent:MOG-A/MOG-B",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.755,
+   "edge_bps": 91.3,
+   "net_edge_bps": 71.3,
+   "score": 0.7548935733350667
+  },
+  {
+   "id": "pairs:DVN/OXY",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.736,
+   "edge_bps": 148.9,
+   "net_edge_bps": 128.9,
+   "score": 0.7363367132698766
+  },
+  {
+   "id": "adr:WIT/WIPRO.NS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.724,
+   "edge_bps": 112.2,
+   "net_edge_bps": 82.2,
+   "score": 0.7239593140779891
+  },
+  {
+   "id": "equivalent:Z/ZG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.583,
+   "edge_bps": 27.0,
+   "net_edge_bps": 7.0,
+   "score": 0.5834859380684516
+  },
+  {
+   "id": "pairs:MDLZ/KO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.577,
+   "edge_bps": 91.7,
+   "net_edge_bps": 71.7,
+   "score": 0.5768055486879495
+  },
+  {
+   "id": "equivalent:IWM/VTWO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.541,
+   "edge_bps": 0.8,
+   "net_edge_bps": -19.2,
+   "score": 0.5407547715106664
+  },
+  {
+   "id": "pairs:PSA/SPG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.539,
+   "edge_bps": 81.3,
+   "net_edge_bps": 61.3,
+   "score": 0.5390025839594764
+  },
+  {
+   "id": "pairs:PSA/WELL",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.469,
+   "edge_bps": 125.0,
+   "net_edge_bps": 105.0,
+   "score": 0.46937482863265934
+  },
+  {
+   "id": "adr:BIDU/9888.HK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.468,
+   "edge_bps": 40.4,
+   "net_edge_bps": 10.4,
+   "score": 0.46824456044288
+  },
+  {
+   "id": "equivalent:VOO/IVV",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.435,
+   "edge_bps": 0.4,
+   "net_edge_bps": -19.6,
+   "score": 0.43455923567504595
+  },
+  {
+   "id": "equivalent:BF-B/BF-A",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.424,
+   "edge_bps": 9.9,
+   "net_edge_bps": -10.1,
+   "score": 0.4239752500803362
+  },
+  {
+   "id": "adr:INFY/INFY.NS",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.415,
+   "edge_bps": 46.8,
+   "net_edge_bps": 16.8,
+   "score": 0.41486489663338594
+  },
+  {
+   "id": "adr:BABA/9988.HK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.381,
+   "edge_bps": 31.5,
+   "net_edge_bps": 1.5,
+   "score": 0.381123388176289
+  },
+  {
+   "id": "adr:MUFG/8306.T",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.337,
+   "edge_bps": 22.3,
+   "net_edge_bps": -7.7,
+   "score": 0.33692527030488034
+  },
+  {
+   "id": "pairs:USB/JPM",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.323,
+   "edge_bps": 47.4,
+   "net_edge_bps": 27.4,
+   "score": 0.3229409358253105
+  },
+  {
+   "id": "adr:RIO/RIO.L",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.314,
+   "edge_bps": 13.0,
+   "net_edge_bps": -17.0,
+   "score": 0.3141536911508583
+  },
+  {
+   "id": "adr:HSBC/HSBA.L",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.309,
+   "edge_bps": 10.1,
+   "net_edge_bps": -19.9,
+   "score": 0.30868890761275475
+  },
+  {
+   "id": "pairs:CNI/CSX",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.286,
+   "edge_bps": 31.5,
+   "net_edge_bps": 11.5,
+   "score": 0.28641434358531
+  },
+  {
+   "id": "equivalent:TLT/SPTL",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.28,
+   "edge_bps": 2.3,
+   "net_edge_bps": -17.7,
+   "score": 0.27973873844748864
+  },
+  {
+   "id": "adr:CNQ/CNQ.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.275,
+   "edge_bps": 5.2,
+   "net_edge_bps": -24.8,
+   "score": 0.274716442216836
+  },
+  {
+   "id": "adr:TD/TD.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.256,
+   "edge_bps": 4.2,
+   "net_edge_bps": -25.8,
+   "score": 0.2555272843696145
+  },
+  {
+   "id": "adr:RY/RY.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.255,
+   "edge_bps": 3.9,
+   "net_edge_bps": -26.1,
+   "score": 0.2554102417281342
+  },
+  {
+   "id": "adr:ENB/ENB.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.247,
+   "edge_bps": 3.7,
+   "net_edge_bps": -26.3,
+   "score": 0.2474357735000218
+  },
+  {
+   "id": "pairs:BMY/MRK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.242,
+   "edge_bps": 58.3,
+   "net_edge_bps": 38.3,
+   "score": 0.24230788425073083
+  },
+  {
+   "id": "equivalent:BRK-A/BRK-B",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.235,
+   "edge_bps": 2.6,
+   "net_edge_bps": -17.4,
+   "score": 0.2346434912763333
+  },
+  {
+   "id": "adr:ASML/ASML.AS",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.211,
+   "edge_bps": 16.2,
+   "net_edge_bps": -13.8,
+   "score": 0.21054949355418237
+  },
+  {
+   "id": "pairs:CNI/UNP",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.199,
+   "edge_bps": 25.1,
+   "net_edge_bps": 5.1,
+   "score": 0.19918034431213527
+  },
+  {
+   "id": "adr:HDB/HDFCBANK.NS",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.175,
+   "edge_bps": 10.9,
+   "net_edge_bps": -19.1,
+   "score": 0.17483381455904698
+  },
+  {
+   "id": "equivalent:SPY/IVV",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.173,
+   "edge_bps": 0.2,
+   "net_edge_bps": -19.8,
+   "score": 0.17267220267000905
+  },
+  {
+   "id": "pairs:CVX/COP",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.17,
+   "edge_bps": 18.4,
+   "net_edge_bps": -1.6,
+   "score": 0.16974011306493578
+  },
+  {
+   "id": "equivalent:QQQ/QQQM",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.163,
+   "edge_bps": 0.4,
+   "net_edge_bps": -19.6,
+   "score": 0.16342386545372795
+  },
+  {
+   "id": "pairs:BMY/JNJ",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.157,
+   "edge_bps": 32.1,
+   "net_edge_bps": 12.1,
+   "score": 0.15709474521051925
+  },
+  {
+   "id": "adr:SHOP/SHOP.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.125,
+   "edge_bps": 4.2,
+   "net_edge_bps": -25.8,
+   "score": 0.12481840171340948
+  },
+  {
+   "id": "adr:NTES/9999.HK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.086,
+   "edge_bps": 9.0,
+   "net_edge_bps": -21.0,
+   "score": 0.08645514644748903
+  },
+  {
+   "id": "pairs:PNC/MS",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.057,
+   "edge_bps": 14.1,
+   "net_edge_bps": -5.9,
+   "score": 0.05654043960135822
+  },
+  {
+   "id": "adr:UL/ULVR.L",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.036,
+   "edge_bps": 1.2,
+   "net_edge_bps": -28.8,
+   "score": 0.03636492690898941
+  },
+  {
+   "id": "pairs:AVGO/MCHP",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.029,
+   "edge_bps": 12.3,
+   "net_edge_bps": -7.7,
+   "score": 0.02931072554623703
+  },
+  {
+   "id": "merger:BWIN",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 86.9,
+   "net_edge_bps": 81.9,
+   "score": 0.0286
+  },
+  {
+   "id": "merger:MG",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 24.6,
+   "net_edge_bps": 19.6,
+   "score": 0.0171
+  },
+  {
+   "id": "pairs:VLO/MPC",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.005,
+   "edge_bps": 0.7,
+   "net_edge_bps": -19.3,
+   "score": 0.005281330120863185
+  },
+  {
+   "id": "adr:JD/9618.HK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.004,
+   "edge_bps": 0.3,
+   "net_edge_bps": -29.7,
+   "score": 0.003984314046921474
+  },
+  {
+   "id": "merger:ACVA",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 0.0,
+   "net_edge_bps": -5.0,
+   "score": 0.0
+  },
+  {
+   "id": "merger:CSR",
+   "signal": "TRADING ABOVE TERMS (bump expected?)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": -22.2,
+   "net_edge_bps": -32.2,
+   "score": -0.0152
+  },
+  {
+   "id": "merger:KVUE",
+   "signal": "TRADING ABOVE TERMS (bump expected?)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": -107.8,
+   "net_edge_bps": -117.8,
+   "score": -0.1646
+  }
+ ]
+}
