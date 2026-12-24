@@ -1,0 +1,792 @@
+{
+ "as_of": "2026-12-23 21:22 EST",
+ "summary": {
+  "total": 85,
+  "active": 1,
+  "by_strategy": {
+   "pairs": {
+    "candidates": 37,
+    "active": 1
+   },
+   "equivalent": {
+    "candidates": 17,
+    "active": 0
+   },
+   "adr": {
+    "candidates": 25,
+    "active": 0
+   },
+   "merger": {
+    "candidates": 6,
+    "active": 0
+   }
+  }
+ },
+ "opportunities": [
+  {
+   "id": "pairs:AVGO/MCHP",
+   "signal": "SELL AVGO / BUY MCHP",
+   "active": true,
+   "zscore": 2.108,
+   "edge_bps": 965.5,
+   "net_edge_bps": 945.5,
+   "score": 2.108098830070357
+  },
+  {
+   "id": "equivalent:BF-B/BF-A",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.897,
+   "edge_bps": 43.6,
+   "net_edge_bps": 23.6,
+   "score": 1.8967628712612983
+  },
+  {
+   "id": "pairs:AVGO/INTC",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.842,
+   "edge_bps": 1137.3,
+   "net_edge_bps": 1117.3,
+   "score": 1.8418404891235245
+  },
+  {
+   "id": "pairs:XOM/CVX",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.731,
+   "edge_bps": 193.8,
+   "net_edge_bps": 173.8,
+   "score": 1.730753688151118
+  },
+  {
+   "id": "adr:IBN/ICICIBANK.NS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.669,
+   "edge_bps": 143.0,
+   "net_edge_bps": 113.0,
+   "score": 1.6692131917302675
+  },
+  {
+   "id": "pairs:CL/KMB",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.639,
+   "edge_bps": 303.0,
+   "net_edge_bps": 283.0,
+   "score": 1.639272602089167
+  },
+  {
+   "id": "pairs:JNJ/ABBV",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.639,
+   "edge_bps": 415.1,
+   "net_edge_bps": 395.1,
+   "score": 1.638900264728617
+  },
+  {
+   "id": "pairs:AIG/CB",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.629,
+   "edge_bps": 230.6,
+   "net_edge_bps": 210.6,
+   "score": 1.6285709647842033
+  },
+  {
+   "id": "pairs:MPC/VLO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.578,
+   "edge_bps": 209.4,
+   "net_edge_bps": 189.4,
+   "score": 1.5780050732149535
+  },
+  {
+   "id": "equivalent:NWSA/NWS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.56,
+   "edge_bps": 89.8,
+   "net_edge_bps": 69.8,
+   "score": 1.55976706983781
+  },
+  {
+   "id": "pairs:XOM/COP",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.541,
+   "edge_bps": 241.6,
+   "net_edge_bps": 221.6,
+   "score": 1.5413345739759021
+  },
+  {
+   "id": "pairs:JPM/USB",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.369,
+   "edge_bps": 173.3,
+   "net_edge_bps": 153.3,
+   "score": 1.3686716850165832
+  },
+  {
+   "id": "adr:HSBC/HSBA.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.298,
+   "edge_bps": 46.3,
+   "net_edge_bps": 16.3,
+   "score": 1.298126293045803
+  },
+  {
+   "id": "pairs:KO/KDP",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.277,
+   "edge_bps": 272.1,
+   "net_edge_bps": 252.1,
+   "score": 1.2773162969605965
+  },
+  {
+   "id": "pairs:XEL/WEC",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.254,
+   "edge_bps": 116.7,
+   "net_edge_bps": 96.7,
+   "score": 1.2535175172846142
+  },
+  {
+   "id": "equivalent:LEN/LEN-B",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.202,
+   "edge_bps": 59.2,
+   "net_edge_bps": 39.2,
+   "score": 1.2016061031621303
+  },
+  {
+   "id": "equivalent:GLD/IAU",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.192,
+   "edge_bps": 1.4,
+   "net_edge_bps": -18.6,
+   "score": 1.1921063935623881
+  },
+  {
+   "id": "equivalent:Z/ZG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.106,
+   "edge_bps": 54.0,
+   "net_edge_bps": 34.0,
+   "score": 1.1062266772107752
+  },
+  {
+   "id": "equivalent:UAA/UA",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.105,
+   "edge_bps": 41.9,
+   "net_edge_bps": 21.9,
+   "score": 1.1049769350212533
+  },
+  {
+   "id": "pairs:MDLZ/KO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.084,
+   "edge_bps": 173.6,
+   "net_edge_bps": 153.6,
+   "score": 1.0843099727730083
+  },
+  {
+   "id": "adr:BABA/9988.HK",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.078,
+   "edge_bps": 93.1,
+   "net_edge_bps": 63.1,
+   "score": 1.0775609136761521
+  },
+  {
+   "id": "pairs:CL/CHD",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.076,
+   "edge_bps": 136.0,
+   "net_edge_bps": 116.0,
+   "score": 1.075624632593273
+  },
+  {
+   "id": "equivalent:EFA/IEFA",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -1.075,
+   "edge_bps": 6.9,
+   "net_edge_bps": -13.1,
+   "score": 1.0754453650301823
+  },
+  {
+   "id": "equivalent:GOOGL/GOOG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 1.028,
+   "edge_bps": 16.3,
+   "net_edge_bps": -3.7,
+   "score": 1.02772423216619
+  },
+  {
+   "id": "adr:NTES/9999.HK",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.939,
+   "edge_bps": 100.5,
+   "net_edge_bps": 70.5,
+   "score": 0.9385723037344967
+  },
+  {
+   "id": "adr:TSM/2330.TW",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.935,
+   "edge_bps": 204.0,
+   "net_edge_bps": 174.0,
+   "score": 0.9347474054505557
+  },
+  {
+   "id": "pairs:CHD/PG",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.922,
+   "edge_bps": 135.5,
+   "net_edge_bps": 115.5,
+   "score": 0.9217078755811823
+  },
+  {
+   "id": "adr:INFY/INFY.NS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.913,
+   "edge_bps": 124.2,
+   "net_edge_bps": 94.2,
+   "score": 0.913155598951185
+  },
+  {
+   "id": "equivalent:IWM/VTWO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.89,
+   "edge_bps": 1.3,
+   "net_edge_bps": -18.7,
+   "score": 0.8895676013741579
+  },
+  {
+   "id": "adr:RY/RY.TO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.82,
+   "edge_bps": 13.9,
+   "net_edge_bps": -16.1,
+   "score": 0.8197450563810917
+  },
+  {
+   "id": "equivalent:TLT/SPTL",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.813,
+   "edge_bps": 6.4,
+   "net_edge_bps": -13.6,
+   "score": 0.8134767833305638
+  },
+  {
+   "id": "pairs:ICE/CME",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.797,
+   "edge_bps": 211.3,
+   "net_edge_bps": 191.3,
+   "score": 0.7970650818187426
+  },
+  {
+   "id": "adr:JD/9618.HK",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.786,
+   "edge_bps": 62.4,
+   "net_edge_bps": 32.4,
+   "score": 0.7863752427974442
+  },
+  {
+   "id": "pairs:MRK/JNJ",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.782,
+   "edge_bps": 144.6,
+   "net_edge_bps": 124.6,
+   "score": 0.7817119393512452
+  },
+  {
+   "id": "adr:NVO/NOVO-B.CO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.781,
+   "edge_bps": 39.9,
+   "net_edge_bps": 9.9,
+   "score": 0.7810643193747433
+  },
+  {
+   "id": "adr:RIO/RIO.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.766,
+   "edge_bps": 33.3,
+   "net_edge_bps": 3.3,
+   "score": 0.7664814985627869
+  },
+  {
+   "id": "pairs:JNJ/LLY",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.76,
+   "edge_bps": 271.9,
+   "net_edge_bps": 251.9,
+   "score": 0.7600222104777556
+  },
+  {
+   "id": "equivalent:BRK-A/BRK-B",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.733,
+   "edge_bps": 7.8,
+   "net_edge_bps": -12.2,
+   "score": 0.7333802520292797
+  },
+  {
+   "id": "adr:SAP/SAP.DE",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.712,
+   "edge_bps": 27.9,
+   "net_edge_bps": -2.1,
+   "score": 0.7120911694711477
+  },
+  {
+   "id": "pairs:PGR/TRV",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.692,
+   "edge_bps": 176.7,
+   "net_edge_bps": 156.7,
+   "score": 0.6915048167071385
+  },
+  {
+   "id": "pairs:XOM/PSX",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.689,
+   "edge_bps": 251.8,
+   "net_edge_bps": 231.8,
+   "score": 0.6890373789462861
+  },
+  {
+   "id": "pairs:XEL/DUK",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.648,
+   "edge_bps": 56.7,
+   "net_edge_bps": 36.7,
+   "score": 0.6477189998439414
+  },
+  {
+   "id": "pairs:CP/CSX",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.646,
+   "edge_bps": 95.8,
+   "net_edge_bps": 75.8,
+   "score": 0.6459849716640818
+  },
+  {
+   "id": "pairs:CL/KDP",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.625,
+   "edge_bps": 163.9,
+   "net_edge_bps": 143.9,
+   "score": 0.6253179696561755
+  },
+  {
+   "id": "adr:ASML/ASML.AS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.596,
+   "edge_bps": 48.4,
+   "net_edge_bps": 18.4,
+   "score": 0.5960141678782275
+  },
+  {
+   "id": "adr:BP/BP.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.591,
+   "edge_bps": 26.3,
+   "net_edge_bps": -3.7,
+   "score": 0.5914264049812861
+  },
+  {
+   "id": "adr:HDB/HDFCBANK.NS",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.561,
+   "edge_bps": 32.5,
+   "net_edge_bps": 2.5,
+   "score": 0.5607335583519353
+  },
+  {
+   "id": "adr:SHEL/SHEL.L",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": 0.526,
+   "edge_bps": 18.7,
+   "net_edge_bps": -11.3,
+   "score": 0.5263108041370876
+  },
+  {
+   "id": "pairs:XOM/VLO",
+   "signal": "WATCH",
+   "active": false,
+   "zscore": -0.511,
+   "edge_bps": 210.6,
+   "net_edge_bps": 190.6,
+   "score": 0.5108679288729111
+  },
+  {
+   "id": "adr:BIDU/9888.HK",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.489,
+   "edge_bps": 47.3,
+   "net_edge_bps": 17.3,
+   "score": 0.48949595367090626
+  },
+  {
+   "id": "adr:TD/TD.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.482,
+   "edge_bps": 8.4,
+   "net_edge_bps": -21.6,
+   "score": 0.48240791274736666
+  },
+  {
+   "id": "pairs:HII/NOC",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.475,
+   "edge_bps": 106.0,
+   "net_edge_bps": 86.0,
+   "score": 0.4752316395112395
+  },
+  {
+   "id": "adr:UL/ULVR.L",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.459,
+   "edge_bps": 14.8,
+   "net_edge_bps": -15.2,
+   "score": 0.458943745426481
+  },
+  {
+   "id": "pairs:TOL/PHM",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.449,
+   "edge_bps": 46.5,
+   "net_edge_bps": 26.5,
+   "score": 0.44928224807827244
+  },
+  {
+   "id": "equivalent:HEI/HEI-A",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.449,
+   "edge_bps": 33.3,
+   "net_edge_bps": 13.3,
+   "score": 0.4486814966562535
+  },
+  {
+   "id": "pairs:PRU/MET",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.434,
+   "edge_bps": 95.8,
+   "net_edge_bps": 75.8,
+   "score": 0.43379540304341263
+  },
+  {
+   "id": "adr:ENB/ENB.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.406,
+   "edge_bps": 6.5,
+   "net_edge_bps": -23.5,
+   "score": 0.40557350240660317
+  },
+  {
+   "id": "adr:CNQ/CNQ.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.39,
+   "edge_bps": 7.7,
+   "net_edge_bps": -22.3,
+   "score": 0.38994915109588646
+  },
+  {
+   "id": "equivalent:QQQ/QQQM",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.387,
+   "edge_bps": 0.9,
+   "net_edge_bps": -19.1,
+   "score": 0.3870637442189934
+  },
+  {
+   "id": "pairs:PSA/SPG",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.383,
+   "edge_bps": 52.1,
+   "net_edge_bps": 32.1,
+   "score": 0.383160402093244
+  },
+  {
+   "id": "pairs:UNP/CNI",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.345,
+   "edge_bps": 43.4,
+   "net_edge_bps": 23.4,
+   "score": 0.3446274942690664
+  },
+  {
+   "id": "pairs:XOM/MPC",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.342,
+   "edge_bps": 139.4,
+   "net_edge_bps": 119.4,
+   "score": 0.34246925746171647
+  },
+  {
+   "id": "adr:MUFG/8306.T",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.284,
+   "edge_bps": 18.2,
+   "net_edge_bps": -11.8,
+   "score": 0.2835765589257706
+  },
+  {
+   "id": "pairs:CVX/COP",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.282,
+   "edge_bps": 29.3,
+   "net_edge_bps": 9.3,
+   "score": 0.28167254330039887
+  },
+  {
+   "id": "pairs:NEE/PEG",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.259,
+   "edge_bps": 46.5,
+   "net_edge_bps": 26.5,
+   "score": 0.2585389741644416
+  },
+  {
+   "id": "pairs:DVN/OXY",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.212,
+   "edge_bps": 42.9,
+   "net_edge_bps": 22.9,
+   "score": 0.21191081943748788
+  },
+  {
+   "id": "equivalent:SPY/IVV",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.202,
+   "edge_bps": 0.3,
+   "net_edge_bps": -19.7,
+   "score": 0.20215936639481852
+  },
+  {
+   "id": "pairs:PYPL/GPN",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.195,
+   "edge_bps": 79.5,
+   "net_edge_bps": 59.5,
+   "score": 0.19477249997826931
+  },
+  {
+   "id": "equivalent:FOXA/FOX",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.192,
+   "edge_bps": 3.2,
+   "net_edge_bps": -16.8,
+   "score": 0.19217125233181093
+  },
+  {
+   "id": "pairs:ADI/QCOM",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.191,
+   "edge_bps": 94.9,
+   "net_edge_bps": 74.9,
+   "score": 0.1908082165475556
+  },
+  {
+   "id": "equivalent:MOG-A/MOG-B",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.167,
+   "edge_bps": 21.6,
+   "net_edge_bps": 1.6,
+   "score": 0.16714042573842017
+  },
+  {
+   "id": "equivalent:VOO/IVV",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.115,
+   "edge_bps": 0.1,
+   "net_edge_bps": -19.9,
+   "score": 0.11505020110553736
+  },
+  {
+   "id": "pairs:CSX/CNI",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.114,
+   "edge_bps": 12.2,
+   "net_edge_bps": -7.8,
+   "score": 0.11429573359408327
+  },
+  {
+   "id": "adr:SHOP/SHOP.TO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.114,
+   "edge_bps": 4.0,
+   "net_edge_bps": -26.0,
+   "score": 0.1140728776635976
+  },
+  {
+   "id": "adr:TM/7203.T",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.068,
+   "edge_bps": 4.0,
+   "net_edge_bps": -26.0,
+   "score": 0.06796756260893395
+  },
+  {
+   "id": "pairs:MDLZ/KDP",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.063,
+   "edge_bps": 11.6,
+   "net_edge_bps": -8.4,
+   "score": 0.06253480156539036
+  },
+  {
+   "id": "adr:SONY/6758.T",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": 0.058,
+   "edge_bps": 3.9,
+   "net_edge_bps": -26.1,
+   "score": 0.05821372956909796
+  },
+  {
+   "id": "adr:WIT/WIPRO.NS",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.047,
+   "edge_bps": 4.9,
+   "net_edge_bps": -25.1,
+   "score": 0.047116420706651084
+  },
+  {
+   "id": "merger:BWIN",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 43.3,
+   "net_edge_bps": 38.3,
+   "score": 0.0164
+  },
+  {
+   "id": "merger:MG",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 14.8,
+   "net_edge_bps": 9.8,
+   "score": 0.0143
+  },
+  {
+   "id": "merger:CSR",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 9.5,
+   "net_edge_bps": -0.5,
+   "score": 0.0092
+  },
+  {
+   "id": "pairs:XEL/SO",
+   "signal": "FLAT (exit zone)",
+   "active": false,
+   "zscore": -0.004,
+   "edge_bps": 0.3,
+   "net_edge_bps": -19.7,
+   "score": 0.003815016019980147
+  },
+  {
+   "id": "merger:ACVA",
+   "signal": "WATCH (below hurdle)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": 0.0,
+   "net_edge_bps": -5.0,
+   "score": 0.0
+  },
+  {
+   "id": "merger:PRTH",
+   "signal": "TRADING ABOVE TERMS (bump expected?)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": -0.0,
+   "net_edge_bps": -5.0,
+   "score": -0.0
+  },
+  {
+   "id": "merger:KVUE",
+   "signal": "TRADING ABOVE TERMS (bump expected?)",
+   "active": false,
+   "zscore": null,
+   "edge_bps": -107.8,
+   "net_edge_bps": -117.8,
+   "score": -0.4318
+  }
+ ]
+}
